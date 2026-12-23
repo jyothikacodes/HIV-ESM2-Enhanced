@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **This repository is superseded and archived. Do not use its results.**
+>
+> This was exploratory, early-stage work. Its evaluation used **ungrouped cross-validation**, which does not prevent identical or near-identical HIV sequences from appearing in both training and test folds. Any performance figures in this repository are therefore **optimistically biased and should not be cited**.
+>
+> The work was redesigned with strict sequence-disjoint splits, matched baselines, multi-seed training, and cluster-bootstrap inference. All current results, code, and documentation live in:
+>
+> ### → **[jyothikacodes/HIV-ESM2-Research](https://github.com/jyothikacodes/HIV-ESM2-Research)**
+>
+> This repository is retained read-only for provenance and transparency only.
+
+---
+
 # HIV-ESM2-Enhanced
 
 This repository implements reproducible methods for predicting HIV drug resistance using ESM-2 protein language model embeddings and downstream classifiers. The project is organized and documented for journal publication, reproducibility review, and external collaboration.
